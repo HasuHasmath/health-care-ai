@@ -124,18 +124,11 @@ Click **Ingest/Re-ingest PDFs** in the application sidebar to create the vector 
 - What is the latest WHO report on malaria?
 
 ## 📸 Application Screenshots
-
+these are in the screenshots folder in the main folder check them
 ### Healthcare AI Chat Interface
-
-![Chat Interface](screenshots/chat-interface.png)
-
 ### Knowledge Base Retrieval
-
-![Knowledge Base](screenshots/knowledge-base.png)
-
 ### Web Search Integration
 
-![Web Search](screenshots/web-search.png)
 
 ## 🔧 My Enhancements
 
